@@ -2,7 +2,7 @@
 <div align="center">
   <img
     width="100%"
-    alt="Caesar AG Perdana — Founder of Dopola.com & Odocom.com | SEO, GEO & AIO Lead | AI Management"
+    alt="Caesar AG Perdana — Founder of dopola.com & odocom.com | SEO, GEO & AIO Lead | AI Management"
     src="https://capsule-render.vercel.app/api?type=blur&height=300&color=timeGradient&reversal=false&text=Caesar+AG+Perdana&textBg=false&fontSize=45&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Founder+of+odocom.com+%7C+Search+Everywhere+Optimization++%7C+Lead+AI+Management&descSize=20&descAlign=50&descAlignY=60"
   />
 </div>
@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://jampok.devs.dev">
     <img
-      alt="8+ Years in Technical SEO, GEO & AIO · Founder of Dopola.com & Odocom.com · AI Harness Engineering & Hermes Agent Workflows"
+      alt="8+ Years in Technical SEO, GEO & AIO · Founder of dopola.com & odocom.com · AI Harness Engineering & Hermes Agent Workflows"
       src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=10B981&center=true&vCenter=true&width=760&lines=8%2B+Years+in+Technical+SEO%2C+GEO+%26+AIO;Founder+of+Dopola.com+%26+Odocom.com;AI+Harness+Engineering+%26+Hermes+Agent+Workflows;Leading+Organic+Growth+Across+20%2B+Client+Websites"
     />
   </a>
@@ -19,7 +19,7 @@
 
 <!-- ===== Machine-Readable Headline (Semantic Text for Search Engines & AI Crawlers) ===== -->
 <p align="center">
-  <strong>Caesar AG Perdana</strong> — Founder of <a href="https://jampok.devs.dev">Dopola.com &amp; Odocom.com</a> · SEO, GEO &amp; AIO Lead · Curug, Tangerang, Indonesia
+  <strong>Caesar AG Perdana</strong> — Founder of <a href="https://jampok.devs.dev">dopola.com &amp; odocom.com</a> · SEO, GEO &amp; AIO Lead · Curug, Tangerang, Indonesia
 </p>
 
 <!-- ===== Connect & Portfolio Badges ===== -->
@@ -64,7 +64,7 @@ With **8+ years of hands-on experience** spanning **Technical SEO**, **Generativ
 | Metric | Highlight |
 | :--- | :--- |
 | **8+ Years** | Technical SEO, On-Page/Off-Page SEO, Content Strategy & Digital Growth (2017–Present) |
-| **~20 Websites** | Active client websites led for SEO, GEO & AIO strategy at Solusiklik.id |
+| **~20 Websites** | Active client websites led for SEO, GEO & AIO strategy |
 | **2 Ventures** | Founded **Dopola.com** & **Odocom.com** focused on B2B mentoring and AI Management |
 | **5 Certifications** | Verified specializations from **Google**, **IBM**, and **UC Davis** |
 | **99.9% Uptime** | Proven foundation in web maintenance, QA testing, and Core Web Vitals optimization |

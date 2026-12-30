@@ -19,7 +19,7 @@
 
 <!-- ===== Machine-Readable Headline (Semantic Text for Search Engines & AI Crawlers) ===== -->
 <p align="center">
-  <strong>Caesar AG Perdana</strong> — Founder of <a href="https://jampok.devs.dev">dopola.com &amp; odocom.com</a> · SEO, GEO &amp; AIO Lead · Curug, Tangerang, Indonesia
+  <strong>Caesar AG Perdana</strong> — Founder of <a href="https://dopola.com">dopola.com</a> &amp; <a href="https://dopola.com">odocom.com</a> · SEO, GEO &amp; AIO Lead · Curug, Tangerang, Indonesia
 </p>
 
 <!-- ===== Connect & Portfolio Badges ===== -->

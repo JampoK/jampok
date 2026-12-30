@@ -3,7 +3,7 @@
   <img
     width="100%"
     alt="Caesar AG Perdana — Founder of Dopola.com & Odocom.com | SEO, GEO & AIO Lead | AI Management"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0D9488,100:10B981&height=210&section=header&text=Caesar%20AG%20Perdana&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=SEO%2C%20GEO%20%26%20AIO%20Lead%20%7C%20Founder%20%7C%20AI%20Management&descSize=17&descAlignY=60&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=blur&height=300&color=timeGradient&reversal=false&text=Caesar+AG+Perdana&textBg=false&fontSize=45&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=Founder+of+odocom.com+%7C+Search+Everywhere+Optimization++%7C+Lead+AI+Management&descSize=20&descAlign=50&descAlignY=60"
   />
 </div>
 
